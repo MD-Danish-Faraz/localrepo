@@ -1,0 +1,134 @@
+7.git tag and releases
+mkdir total
+cd total
+
+git init
+
+git config --global user.name "username"
+git config --global user.email "email"
+
+git config --list
+
+echo "hello-git" >> file1.txt
+cat file1.txt
+
+git add file1.txt
+git commit -m "my 1st commit"
+
+echo "hello BIT" >> file2.txt
+cat file2.txt
+
+git add file2.txt
+git commit -m "my 2nd commit"
+
+git log --oneline
+
+git tag v1.0
+git tag
+
+git tag v1.0 <commit-id>
+git show v1.0
+
+git remote add origin https://github.com/username/total.git
+
+git branch -M main
+
+git push -u origin main
+
+git push origin v1.0
+
+8.
+mkdir git-practical
+cd git-practical
+
+git init
+
+git config --global user.name "MD Danish Faraz"
+git config --global user.email "your-email@gmail.com"
+
+git config --list
+
+echo "hello" >> file1.txt
+git add .
+git commit -m "Added file 1"
+
+git checkout -b source-branch
+
+echo "feature 1" >> file1.txt
+git add file1.txt
+git commit -m "commit C1"
+
+echo "feature 2" >> file2.txt
+git add file2.txt
+git commit -m "commit C2"
+
+echo "feature 3" >> file3.txt
+git add file3.txt
+git commit -m "commit C3"
+
+echo "feature 4" >> file4.txt
+git add file4.txt
+git commit -m "commit C4"
+
+git log --oneline
+
+git checkout main
+git checkout -b target-branch
+
+git log --oneline source-branch
+
+
+9.
+mkdir history
+cd history
+git init
+git config --global user.name "username"
+git config --global user.email "email"
+git config --list
+echo "hello" >> file1.txt
+git add file1.txt
+git commit -m "Added git history info"
+git log --oneline
+git show <commit-id>
+
+10.
+# Step 1: Open the Git repository
+cd path/to/your/repository
+
+# Step 2:
+git init
+git log --oneline
+
+# Step 3:
+git log --author="John Doe"
+
+# Step 4:
+git log --author="John Doe" --since="2023-01-01" --until="2023-12-31"
+```[cite: 2]
+
+
+11.
+git init
+git config --list
+echo "hello" >> file1.txt
+git add file1.txt
+git commit -m "my 1st commit"
+echo "hello" >> file2.txt
+git add file2.txt
+git commit -m "my 2nd commit"
+echo "hello" >> file3.txt
+git add file3.txt
+git commit -m "my 3rd commit"
+echo "hello" >> file4.txt
+git add file4.txt
+git commit -m "my 4th commit"
+echo "hello" >> file5.txt
+git add file5.txt
+git commit -m "my 5th commit"
+git log -n 5
+
+12.
+git log --oneline
+git revert <commit-id>
+# verify the changes
+git log --oneline
